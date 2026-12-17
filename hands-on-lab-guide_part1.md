@@ -70,7 +70,7 @@
 
 > 🔗 **<https://github.com/swanyhong-gm/tradelog-rescue>**
 > 
-> 🔗**<https://github.com/dokyunkim-gl/tradelog-rescue>**
+> 🔗 **<https://github.com/dokyunkim-gl/tradelog-rescue>**
 
 1. 저장소 우측 상단 **`Use this template` → `Create a new repository`** 를 누릅니다.
 2. Repository name은 `tradelog-rescue`, 공개 범위는 **Private** 을 권장합니다. **`Create repository`** 를 누릅니다.
